@@ -26,6 +26,7 @@ Java 백엔드 개발자 취업 면접을 준비하기 위한 질문 저장소�
 - [Spring Boot란 무엇이며, Spring Framework와 어떤 차이가 있나요?](Spring/spring-boot.md)
 - [IoC와 DI란 무엇인가요?](Spring/ioc-di.md)
 - [Spring Bean이란 무엇인가요?](Spring/spring-bean.md)
+- [Spring MVC의 동작 흐름을 설명해주세요.](Spring/spring-mvc.md)
 
 ### JPA
 
