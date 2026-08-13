@@ -28,6 +28,7 @@ Java 백엔드 개발자 취업 면접을 준비하기 위한 질문 저장소�
 - [Spring Bean이란 무엇인가요?](Spring/spring-bean.md)
 - [Spring MVC의 동작 흐름을 설명해주세요.](Spring/spring-mvc.md)
 - [@Transactional이란 무엇인가요?](Spring/transactional.md)
+- [AOP란 무엇인가요?](Spring/aop.md)
 
 ### JPA
 
