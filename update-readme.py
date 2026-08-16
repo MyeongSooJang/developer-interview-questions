@@ -13,6 +13,11 @@ CATEGORIES = [
 ]
 
 
+def get_main_question(content):
+    match = re.search(r"^## Q\. (.+)$", content, re.MULTILINE)
+    return match.group(1) if match else None
+
+
 def count_questions(dir_path):
     count = 0
     if not os.path.isdir(dir_path):
@@ -22,7 +27,8 @@ def count_questions(dir_path):
             fpath = os.path.join(dir_path, fname)
             with open(fpath, encoding="utf-8") as f:
                 content = f.read()
-            count += len(re.findall(r"^## Q\.", content, re.MULTILINE))
+            if get_main_question(content):
+                count += 1
     return count
 
 
@@ -36,8 +42,8 @@ def get_links(dir_path, dir_name):
         fpath = os.path.join(dir_path, fname)
         with open(fpath, encoding="utf-8") as f:
             content = f.read()
-        matches = re.findall(r"^## Q\. (.+)$", content, re.MULTILINE)
-        for title in matches:
+        title = get_main_question(content)
+        if title:
             links.append(f"- [{title}]({dir_name}/{fname})")
     return links
 
