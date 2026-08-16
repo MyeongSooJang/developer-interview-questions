@@ -45,6 +45,11 @@ Java 백엔드 개발자 취업 면접을 준비하기 위한 질문 저장소�
 
 ### 알고리즘 및 자료구조
 
+- [시간복잡도란 무엇인가요?](알고리즘-및-자료구조/time-complexity.md)
+- [ArrayList와 LinkedList의 차이를 설명해주세요.](알고리즘-및-자료구조/array-vs-linkedlist.md)
+- [HashMap이 무엇인지 설명해주세요.](알고리즘-및-자료구조/hashmap.md)
+- [Stack과 Queue의 차이를 설명해주세요.](알고리즘-및-자료구조/stack-queue.md)
+
 ### 기본 CS
 
 - [OSI 7계층이란 무엇인가요?](기본-CS/OSI-7계층.md)
@@ -53,6 +58,9 @@ Java 백엔드 개발자 취업 면접을 준비하기 위한 질문 저장소�
 - [CORS란 무엇인가요?](기본-CS/CORS.md)
 - [Design Pattern - Singleton](기본-CS/singleton.md)
 - [Design Pattern - Factory](기본-CS/factory.md)
+- [프로세스와 스레드의 차이를 설명해주세요.](기본-CS/process-thread.md)
+- [HTTP와 HTTPS의 차이를 설명해주세요.](기본-CS/http-https.md)
+- [GET과 POST의 차이를 설명해주세요.](기본-CS/http-method.md)
 
 ## Question Template
 
