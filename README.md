@@ -5,7 +5,7 @@ Java 백엔드 개발자 취업 면접을 준비하기 위한 질문 저장소�
 
 ## Categories
 
-### Java
+### Java (13)
 
 - [JVM이란 무엇인가요?](Java/jvm.md)
 - [GC(Garbage Collection)란 무엇인가요?](Java/gc.md)
@@ -21,7 +21,7 @@ Java 백엔드 개발자 취업 면접을 준비하기 위한 질문 저장소�
 - [Java의 예외 종류에는 어떤 것들이 있고 무슨 차이가 있나요?](Java/exception.md)
 - [equals()와 hashCode()를 같이 재정의하는 이유는 무엇인가요?](Java/equals-hashcode.md)
 
-### Spring
+### Spring (6)
 
 - [Spring Boot란 무엇이며, Spring Framework와 어떤 차이가 있나요?](Spring/spring-boot.md)
 - [IoC와 DI란 무엇인가요?](Spring/ioc-di.md)
@@ -30,9 +30,9 @@ Java 백엔드 개발자 취업 면접을 준비하기 위한 질문 저장소�
 - [@Transactional이란 무엇인가요?](Spring/transactional.md)
 - [AOP란 무엇인가요?](Spring/aop.md)
 
-### JPA
+### JPA (0)
 
-### DB
+### DB (8)
 
 - [트랜잭션이란 무엇인가요?](DB/트랜잭션.md)
 - [인덱스(Index)란 무엇인가요? 어떤 경우에 인덱스를 사용해야 할까요?](DB/인덱스.md)
@@ -43,14 +43,14 @@ Java 백엔드 개발자 취업 면접을 준비하기 위한 질문 저장소�
 - [정규화와 역정규화란 무엇인가요?](DB/정규화-역정규화.md)
 - [DDL, DML, DCL에 대해 설명해주세요.](DB/DDL-DML-DCL.md)
 
-### 알고리즘 및 자료구조
+### 알고리즘 및 자료구조 (4)
 
 - [시간복잡도란 무엇인가요?](알고리즘-및-자료구조/time-complexity.md)
 - [ArrayList와 LinkedList의 차이를 설명해주세요.](알고리즘-및-자료구조/array-vs-linkedlist.md)
 - [HashMap이 무엇인지 설명해주세요.](알고리즘-및-자료구조/hashmap.md)
 - [Stack과 Queue의 차이를 설명해주세요.](알고리즘-및-자료구조/stack-queue.md)
 
-### 기본 CS
+### 기본 CS (10)
 
 - [OSI 7계층이란 무엇인가요?](기본-CS/OSI-7계층.md)
 - [https://www.google.com 접속 시 일어나는 과정](기본-CS/구글-접속-과정.md)
