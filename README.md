@@ -61,6 +61,7 @@ Java 백엔드 개발자 취업 면접을 준비하기 위한 질문 저장소�
 - [프로세스와 스레드의 차이를 설명해주세요.](기본-CS/process-thread.md)
 - [HTTP와 HTTPS의 차이를 설명해주세요.](기본-CS/http-https.md)
 - [GET과 POST의 차이를 설명해주세요.](기본-CS/http-method.md)
+- [쿠키, 세션, JWT의 차이를 설명해주세요.](기본-CS/cookie-session-jwt.md)
 
 ## Question Template
 
