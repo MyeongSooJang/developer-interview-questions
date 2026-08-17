@@ -12,10 +12,10 @@ REST API에서는 `@RestController`를 사용해 ViewResolver 없이 바로 JSON
 
 ### 꼬리질문
 
-**Q. DispatcherServlet이란 무엇인가요?**
+**Q. HandlerMapping과 HandlerAdapter의 역할은 어떻게 다른가요?**
 
-A. DispatcherServlet은 모든 HTTP 요청을 가장 먼저 받아 적절한 Controller로 분배하는 Front Controller입니다.
-하나의 진입점에서 요청을 중앙 집중식으로 처리하기 때문에 공통 처리(인증, 로깅 등)를 한 곳에서 관리할 수 있습니다.
+A. HandlerMapping은 요청 URL을 어떤 Controller가 처리할지 찾아 결정하는 역할이고, HandlerAdapter는 찾아낸 Controller를 실제로 실행시키는 역할입니다.
+역할을 이렇게 분리해 둔 덕분에 `@Controller` 기반이든 다른 방식으로 구현된 핸들러든 DispatcherServlet이 동일한 방식으로 처리할 수 있습니다.
 
 **Q. @Controller와 @RestController의 차이는 무엇인가요?**
 
