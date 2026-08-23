@@ -8,14 +8,16 @@
       "Bash(mv database/트랜잭션.md DB/)",
       "mcp__claude_ai_Notion__notion-search",
       "mcp__claude_ai_Notion__notion-fetch",
+      "mcp__claude_ai_Notion__notion-query-data-sources",
       "WebSearch",
       "Bash(git add *)",
       "Bash(git commit -m ' *)",
-      "Bash(git config *)",
       "Bash(git commit *)",
+      "Bash(git config *)",
       "Bash(git push *)",
+      "Bash(git pull *)",
+      "Bash(git stash *)",
       "Bash(gh auth *)",
-      "mcp__claude_ai_Notion__notion-query-data-sources",
       "Bash(curl -fsSL https://cli.github.com/packages/githubcli-archive-keyring.gpg)",
       "Bash(sudo dd of=/usr/share/keyrings/githubcli-archive-keyring.gpg)",
       "Bash(sudo chmod go+r /usr/share/keyrings/githubcli-archive-keyring.gpg)",
@@ -24,7 +26,8 @@
       "Bash(sudo tee /etc/apt/sources.list.d/github-cli.list)",
       "Bash(sudo apt update)",
       "Bash(sudo apt install gh -y)",
-      "Bash(python3 *)"
+      "Bash(python3 *)",
+      "Bash(python update-readme.py)"
     ]
   }
 }
