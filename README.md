@@ -5,12 +5,13 @@ Java 백엔드 개발자 취업 면접을 준비하기 위한 질문 저장소�
 
 ## Categories
 
-### Java (13)
+### Java (14)
 
 - [자바가 컴파일되는 과정을 설명해주세요.](Java/compile.md)
 - [equals()와 hashCode()를 같이 재정의하는 이유는 무엇인가요?](Java/equals-hashcode.md)
 - [Java의 예외 종류에는 어떤 것들이 있고 무슨 차이가 있나요?](Java/exception.md)
 - [GC(Garbage Collection)란 무엇인가요?](Java/gc.md)
+- [제네릭(Generic)이란 무엇이고, 왜 사용하나요?](Java/generic.md)
 - [불변 객체란 무엇인지 설명해주세요.](Java/immutable.md)
 - [인터페이스와 추상 클래스의 차이점에 대해 설명해주세요.](Java/interface-abstract.md)
 - [JVM이란 무엇인가요?](Java/jvm.md)
@@ -21,18 +22,20 @@ Java 백엔드 개발자 취업 면접을 준비하기 위한 질문 저장소�
 - [String, StringBuffer, StringBuilder의 차이에 대해 설명해주세요.](Java/string.md)
 - [Wrapper Class란 무엇이며, Boxing과 Unboxing은 무엇인지 설명해주세요.](Java/wrapper-class.md)
 
-### Spring (6)
+### Spring (7)
 
 - [AOP란 무엇인가요?](Spring/aop.md)
+- [Filter와 Interceptor의 차이는 무엇인가요?](Spring/filter-interceptor.md)
 - [IoC와 DI란 무엇인가요?](Spring/ioc-di.md)
 - [Spring Bean이란 무엇인가요?](Spring/spring-bean.md)
 - [Spring Boot란 무엇이며, Spring Framework와 어떤 차이가 있나요?](Spring/spring-boot.md)
 - [Spring MVC의 동작 흐름을 설명해주세요.](Spring/spring-mvc.md)
 - [@Transactional이란 무엇인가요?](Spring/transactional.md)
 
-### JPA (1)
+### JPA (2)
 
 - [JPA란 무엇인가요?](JPA/jpa-orm.md)
+- [영속성 컨텍스트(Persistence Context)란 무엇인가요?](JPA/persistence-context.md)
 
 ### DB (8)
 
@@ -52,15 +55,17 @@ Java 백엔드 개발자 취업 면접을 준비하기 위한 질문 저장소�
 - [Stack과 Queue의 차이를 설명해주세요.](알고리즘-및-자료구조/stack-queue.md)
 - [시간복잡도란 무엇인가요?](알고리즘-및-자료구조/time-complexity.md)
 
-### 기본 CS (10)
+### 기본 CS (12)
 
 - [CORS란 무엇인가요?](기본-CS/CORS.md)
 - [OSI 7계층이란 무엇인가요?](기본-CS/OSI-7계층.md)
 - [TCP와 UDP의 차이점은 무엇인가요?](기본-CS/TCPUDP.MD)
 - [쿠키, 세션, JWT의 차이를 설명해주세요.](기본-CS/cookie-session-jwt.md)
+- [데드락(Deadlock)이란 무엇인가요?](기본-CS/deadlock.md)
 - [팩토리 패턴이란 무엇인가요?](기본-CS/factory.md)
 - [HTTP와 HTTPS의 차이를 설명해주세요.](기본-CS/http-https.md)
 - [GET과 POST의 차이를 설명해주세요.](기본-CS/http-method.md)
+- [Mutex와 Semaphore의 차이를 설명해주세요.](기본-CS/mutex-semaphore.md)
 - [프로세스와 스레드의 차이를 설명해주세요.](기본-CS/process-thread.md)
 - [싱글톤 패턴이란 무엇인가요?](기본-CS/singleton.md)
 - [https://www.google.com 접속 시 일어나는 과정은 무엇인가요?](기본-CS/구글-접속-과정.md)
