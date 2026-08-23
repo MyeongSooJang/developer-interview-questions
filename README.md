@@ -32,9 +32,10 @@ Java 백엔드 개발자 취업 면접을 준비하기 위한 질문 저장소�
 - [Spring MVC의 동작 흐름을 설명해주세요.](Spring/spring-mvc.md)
 - [@Transactional이란 무엇인가요?](Spring/transactional.md)
 
-### JPA (2)
+### JPA (3)
 
 - [JPA란 무엇인가요?](JPA/jpa-orm.md)
+- [N+1 문제란 무엇인가요?](JPA/n-plus-one.md)
 - [영속성 컨텍스트(Persistence Context)란 무엇인가요?](JPA/persistence-context.md)
 
 ### DB (8)
