@@ -5,6 +5,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 
 CATEGORIES = [
     ("Java", "Java"),
+    ("JavaScript", "JavaScript"),
     ("Spring", "Spring"),
     ("JPA", "JPA"),
     ("DB", "DB"),
