@@ -2,18 +2,37 @@
 
 ## Q. 자바의 메모리 영역에는 뭐가 있는지 설명해주세요.
 
-### 답변
-자바의 메모리 영역은 JVM이 프로그램 실행 시 사용하는 Runtime Data Area로, 크게 5가지 영역으로 나뉩니다.
+- 질문 유형: 06. 나열
 
-Method Area는 모든 스레드가 공유하며 클래스, 인터페이스, static 변수가 저장되고, Heap 영역은 new 키워드로 생성된 객체가 저장되며 GC가 메모리를 회수합니다.
-Stack 영역은 스레드마다 독립적으로 존재하며, 메서드 호출 시 스택 프레임이 생성되어 지역변수와 매개변수가 저장되고 메서드 종료 시 삭제됩니다.
+**모범답안**
 
-이 외에 스레드마다 현재 실행 중인 명령어 주소를 저장하는 PC Register와, 네이티브 코드 실행 시 사용되는 Native Method Stack도 존재합니다.
+JVM의 **런타임 데이터 영역**은 스레드가 공유하는 영역과 스레드마다 따로 가지는 영역으로 나뉩니다.
+공유 영역 중 **Method Area**에는 클래스의 구조와 메서드 정보가 저장됩니다.
+**Heap**에는 객체와 배열이 저장되고, GC가 관리합니다.
+스레드별 **Stack**에는 메서드를 호출할 때마다 스택 프레임이 쌓여, 지역 변수와 매개변수를 보관합니다.
+이 밖에 실행 중인 명령어 주소를 담는 **PC Register**와, 네이티브 메서드를 위한 **Native Method Stack**이 있습니다.
+
+**핵심 키워드**
+
+- Method Area
+- Heap
+- Stack
+- PC Register
+- Native Method Stack
 
 ### 꼬리질문
 
-**Q. 어떤 메모리 영역이 스레드 간에 공유되나요?**
+**Q. Stack과 Heap의 차이는 무엇인가요?**
 
-A. Method Area와 Heap 영역은 모든 스레드가 공유하기 때문에 동시성 이슈가 발생할 수 있습니다.
-반면 Stack, PC Register, Native Method Stack은 스레드마다 독립적으로 존재합니다.
-이 때문에 멀티스레드 환경에서는 Heap에 저장된 객체에 대한 동기화 처리가 필요합니다.
+A. Stack의 데이터는 메서드가 끝나면 프레임과 함께 바로 사라지지만, Heap의 객체는 GC가 회수할 때까지 남습니다.
+또 Stack이 넘치면 `StackOverflowError`, Heap이 부족하면 `OutOfMemoryError`가 발생합니다.
+
+**Q. 스레드 간에 메모리를 공유하면 어떤 문제가 생기나요?**
+
+A. 여러 스레드가 Heap의 같은 객체를 동시에 수정하면 값이 꼬이는 경쟁 상태가 생길 수 있습니다.
+이런 경우에는 `synchronized` 같은 동기화가 필요합니다.
+
+**Q. Java 8에서 PermGen은 어떻게 바뀌었나요?**
+
+A. HotSpot JVM은 PermGen을 없애고, 클래스 메타데이터를 네이티브 메모리를 사용하는 Metaspace에 저장합니다.
+static 변수는 Metaspace가 아니라 Heap에 있는 `Class` 객체 쪽에 저장됩니다.
