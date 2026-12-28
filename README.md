@@ -50,7 +50,7 @@ Java 백엔드 개발자 취업 면접을 준비하기 위한 질문 저장소�
 - [N+1 문제란 무엇인가요?](JPA/n-plus-one.md)
 - [영속성 컨텍스트(Persistence Context)란 무엇인가요?](JPA/persistence-context.md)
 
-### DB (10)
+### DB (11)
 
 - [DDL, DML, DCL에 대해 설명해주세요.](DB/DDL-DML-DCL.md)
 - [INNER JOIN과 OUTER JOIN의 차이는 무엇인가요?](DB/JOIN.md)
@@ -58,6 +58,7 @@ Java 백엔드 개발자 취업 면접을 준비하기 위한 질문 저장소�
 - [PK와 FK는 각각 무엇인가요?](DB/PK-FK-UK-CK.md)
 - [RDBMS와 NoSQL의 차이는 무엇인가요?](DB/RDBMS-NoSQL.md)
 - [낙관적 락과 비관적 락의 차이는 무엇인가요?](DB/낙관적-비관적-락.md)
+- [쿼리 실행 계획이란 무엇이며, 옵티마이저와 실행 엔진은 각각 어떤 역할을 하나요?](DB/실행계획.md)
 - [인덱스(Index)란 무엇인가요? 어떤 경우에 인덱스를 사용해야 할까요?](DB/인덱스.md)
 - [정규화란 무엇인가요?](DB/정규화-역정규화.md)
 - [트랜잭션 격리 레벨이란 무엇인가요?](DB/트랜잭션-격리레벨.md)
